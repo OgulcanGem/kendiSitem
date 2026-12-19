@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oğulcan Gem | Yazılım Mühendisliği</title>
+<meta name="description" content="Fırat Üniversitesi Yazılım Mühendisliği öğrencisi Oğulcan Gem'in eğitim geçmişi, veri analizi ve makine öğrenmesi çalışmaları.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px;--bg:#080e17;--fg:#f3f7fc;--muted:#a5b2c5;--green:#53ebc8;--line:#222e3c;--soft:#10262b;--b:#334152;color-scheme:dark}
+html.light{--bg:#f8fbff;--fg:#101e32;--muted:#46576b;--green:#007b70;--line:#d5e0ea;--soft:#d6f5ef;--b:#b1c2ce;color-scheme:light}
+body{margin:0;font:1rem/1.6 Arial,sans-serif;background:var(--bg);color:var(--fg)}a{color:inherit;text-decoration:none}a:hover,nav .on,em{color:var(--green)}em{font-style:normal}
+.wrap{width:min(1160px,87%);margin:auto}header{position:sticky;top:0;background:var(--bg);z-index:2;border-bottom:1px solid var(--line)}
+header .wrap,nav,.actions,.link,h2,footer .wrap,.contacts{display:flex;align-items:center}
+header .wrap,footer .wrap{justify-content:space-between;min-height:84px}.logo{font-size:1.87rem;font-weight:800;letter-spacing:-2px}nav{gap:36px;color:var(--muted);font-size:.94rem}nav a{position:relative}.on:after{content:"";position:absolute;bottom:-9px;left:0;width:100%;height:2px;background:var(--green)}
+button{cursor:pointer;border:1px solid var(--b);background:none;border-radius:50%;color:inherit;width:40px;height:40px;display:grid;place-items:center}button:hover{color:var(--green);border-color:currentColor}svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}.light .sun,.moon{display:none}.light .moon{display:block}
+.hero{display:grid;grid-template-columns:51% 49%;align-items:center;min-height:clamp(545px,44vw,640px);position:relative}.intro{padding:60px 0;z-index:1}.hello{display:flex;align-items:center;gap:14px;color:var(--green);font:1.1rem monospace}.hello:before{content:"";width:38px;height:2px;background:currentColor}
+h1{font-size:clamp(3rem,6.5vw,5.65rem);letter-spacing:-.066em;line-height:1.14;margin:15px 0 12px}h3{margin:0;font-size:1.18rem;letter-spacing:-.025em}p{color:var(--muted);margin:6px 0 0}.intro p{max-width:480px;font-size:1.19rem;line-height:1.7}.intro strong{color:var(--fg);font-weight:500}.actions{gap:14px;margin-top:32px}.link{gap:10px;justify-content:center;padding:12px 24px;border-radius:9px;font-weight:bold;border:1px solid var(--b);transition:transform .2s}.link:hover{transform:translateY(-3px);border-color:var(--green)}.primary,.primary:hover{color:var(--bg);background:var(--green);border-color:var(--green)}
+.art{position:relative;width:110%;margin-left:-5%;aspect-ratio:1.12;background:radial-gradient(ellipse,#0adfc710,transparent 68%)}.art:before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse,#0007,transparent 72%)}canvas{position:absolute;width:100%;height:100%}
+.details{display:grid;grid-template-columns:51% 49%;border-block:1px solid var(--line);padding:58px 0 66px}.details section+section{border-left:1px solid var(--line);padding-left:12%}h2{font-size:1.82rem;letter-spacing:-.045em;gap:15px;margin:0 0 33px}h2 svg,.icon{color:var(--green);width:29px;height:29px}.timeline{border-left:1px solid var(--b);margin-left:7px;padding-left:29px}.school{position:relative}.school:before{content:"";width:10px;height:10px;background:var(--green);box-shadow:0 0 0 5px var(--soft);border-radius:50%;position:absolute;left:-34.5px;top:6px}.date{color:var(--green);font: .94rem/1.5 monospace;margin-bottom:6px}.school+.school,.topic+.topic{margin-top:30px}.topic{display:flex;gap:18px}.icon{width:48px;height:48px;background:var(--soft);border-radius:12px;display:grid;place-items:center;flex-shrink:0}.icon svg{width:25px;height:25px}.topic p{max-width:385px}
+#iletisim{padding:54px 0}.contacts{gap:32px;flex-wrap:wrap}.contacts a{display:flex;align-items:center;gap:12px}.contacts svg{color:var(--green)}footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}.footlinks{display:flex;gap:24px}
+@media(max-width:850px){.hero{min-height:470px}.intro p{font-size:1.04rem}.details section+section{padding-left:6%}nav{gap:19px}.art{width:107%}.wrap{width:90%}.topic{gap:12px}}
+@media(max-width:700px){header .wrap{min-height:68px;flex-wrap:wrap;padding:10px 0 16px}nav{order:3;width:100%;justify-content:space-between;gap:4px;font-size:.87rem}html{scroll-padding-top:120px}.hero,.details{display:block}.intro{padding:50px 0 0}.art{width:min(100%,390px);margin:auto;aspect-ratio:1.25}h1{font-size:clamp(2.65rem,12.7vw,4.7rem)}.link{padding:11px 18px}.actions{margin-top:23px}.details,.details section+section,#iletisim{padding:34px 0}.details section+section{margin-top:36px;border:0;border-top:1px solid var(--line);padding-bottom:0}h2{font-size:1.55rem;margin-bottom:22px}.contacts{gap:16px;align-items:start;flex-direction:column;overflow-wrap:anywhere}.footlinks{gap:12px}footer .wrap{flex-wrap:wrap;gap:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.favs{padding:46px 0;border-bottom:1px solid var(--line)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.favorite{display:flex;align-items:center;gap:clamp(18px,2vw,32px);margin:0}
+.favorite figcaption{font-size:clamp(1.17rem,1.7vw,1.55rem);font-weight:700;letter-spacing:-.03em;line-height:1.22}
+.sleeve{position:relative;width:39%;max-width:208px;flex:none}
+.sleeve:before{content:"";position:absolute;right:0;top:3%;height:94%;aspect-ratio:1;border-radius:50%;background:conic-gradient(#11131a,#424754 16%,#12141b 24%,#080a10 48%,#393e49 65%,#101119 73%,#11131a);box-shadow:0 0 0 1px #53596a}
+.sleeve:after{content:"";position:absolute;right:0;top:3%;height:94%;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(transparent 0 2px,#0006 3px)}
+.sleeve img{position:relative;z-index:1;width:77%;height:auto;aspect-ratio:1;object-fit:cover;display:block;border-radius:6px;box-shadow:4px 0 8px #0006}
+.frame{width:39%;max-width:208px;flex:none;border-radius:5px;background:#141c27;overflow:hidden}
+.frame:before,.frame:after{content:"";display:block;height:6px;margin:5px;background:repeating-linear-gradient(90deg,#85919e 0 6px,transparent 6px 14px)}
+.frame svg{width:100%;height:auto;display:block;stroke:none}
+@media(max-width:720px){.pair{grid-template-columns:1fr;gap:24px}.favs{padding:34px 0}.favs h2{font-size:clamp(1.13rem,5.45vw,1.55rem);gap:10px}.favorite figcaption{font-size:1.25rem}.sleeve,.frame{max-width:162px}}
+
+.game-cover{display:flex;width:39%;flex:none;max-width:208px;justify-content:center}
+.game-cover img{display:block;width:auto;height:auto;max-width:100%;border-radius:7px;box-shadow:0 4px 14px #0003}
+.game-cover .portrait{max-width:75%}
+@media(max-width:720px){.game-cover{max-width:162px}}
+
+.dans{position:fixed;z-index:100;left:calc(9px + env(safe-area-inset-left,0px));bottom:calc(5px + env(safe-area-inset-bottom,0px));width:clamp(48px,5vw,72px);height:auto;pointer-events:none;user-select:none;transform-origin:50% 95%;animation:dans 1.3s ease-in-out infinite}
+@keyframes dans{
+0%,100%{transform:translateX(-3%) rotate(-8deg)}
+12.5%,62.5%{transform:translateY(1%) scale(1.04,.94)}
+25%{transform:translate(3%,-12%) rotate(5deg)}
+50%{transform:translateX(3%) rotate(8deg)}
+75%{transform:translate(-3%,-12%) rotate(-5deg)}
+}
+@media(max-width:700px){.dans{width:44px;left:calc(5px + env(safe-area-inset-left,0px))}}
+@media(prefers-reduced-motion:reduce){.dans{animation:none}}
+
+@media(max-width:420px){nav{font-size:clamp(.7rem,3.35vw,.87rem)}}
+#oyun{padding-top:26px}
+.arcade-bar{display:flex;gap:8px;align-items:center;margin-bottom:16px;flex-wrap:wrap}
+.arcade-bar button{border-radius:10px;display:flex;align-items:center;justify-content:center;width:auto;padding:0 16px;font:600 15px Arial;gap:8px}
+.arcade-bar button[aria-pressed=true]{background:var(--soft);border-color:var(--green);color:var(--green)}
+#expand{margin-left:auto;padding:0 10px}
+#player{position:relative;height:clamp(430px,calc(100dvh - 225px),680px);border:1px solid var(--b);border-radius:18px;overflow:hidden;background:#10101c}
+#player iframe{border:0;width:100%;height:100%;display:block}
+#player iframe[hidden]{display:block;position:absolute;inset:0;visibility:hidden;pointer-events:none}
+#player:fullscreen{height:100%;border:0;border-radius:0}
+#controls{color:var(--muted);font-size:.93rem;margin:12px 0 0}
+@media(max-width:560px){.arcade-bar{gap:5px}.arcade-bar button{font-size:clamp(11px,3.4vw,14px);padding:0 7px}#expand span{display:none}#expand{padding:0 7px}#player{height:clamp(440px,100svh - 215px,630px)}}
+</style>
+<header><div class="wrap"><a class="logo" href="#hakkimda" aria-label="Oğulcan Gem">OG<em>.</em></a>
+<nav><a class="on" href="#hakkimda">Hakkımda</a><a href="#egitim">Eğitim</a><a href="#ilgi">İlgi Alanları</a><a href="#iletisim">İletişim</a><a href="#oyun">Oyun</a></nav>
+<button aria-label="Temayı değiştir"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg></button></div></header>
+<main class="wrap">
+<section id="hakkimda" class="hero"><div class="intro"><div class="hello">Merhaba, ben</div><h1>Oğulcan Gem<em>.</em></h1>
+<p>Fırat Üniversitesi’nde Yazılım Mühendisliği öğrencisiyim. <strong>Veri analizi</strong> ve <strong>makine öğrenmesi</strong> üzerine çalışıyorum.</p>
+<div class="actions"><a class="link primary github" href="https://github.com/OgulcanGem" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.2 1.77 1.2 1.04 1.77 2.72 1.26 3.38.96.11-.75.41-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.19-3.11-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.82 0c2.22-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07a4.5 4.5 0 0 1 1.19 3.11c0 4.45-2.72 5.43-5.3 5.72.42.36.79 1.07.79 2.16v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub</a>
+<a target="_blank" rel="noopener" href="https://www.linkedin.com/in/o%C4%9Fulcan-gem-5625b9299/" class="link"><svg viewBox="0 0 24 24" fill="currentColor" style="stroke:none;fill:currentColor"><path fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2M5 9v10h3V9zm1.5-5a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 1 0 0-3.4M10 9v10h3v-5.4c0-2.9 3.5-3.1 3.5 0V19h3v-6q0-6.5-6.5-3V9z"/></svg>LinkedIn</a></div></div><div class="art"><canvas aria-hidden="true"></canvas></div></section>
+<div class="details"><section id="egitim"><h2><svg viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6m4-2v7"/></svg>Eğitim</h2>
+<div class="timeline"><div class="school"><div class="date">2026 – Devam ediyor</div><h3>Fırat Üniversitesi</h3><p>Yazılım Mühendisliği · Lisans</p></div>
+<div class="school"><div class="date">2023 – 2025</div><h3>Balıkesir Üniversitesi</h3><p>Bilgisayar Programcılığı · Ön Lisans</p></div></div></section>
+<section id="ilgi"><h2><svg viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg>İlgi Alanları</h2>
+<div class="topic"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-5m5 5V5m5 11V8"/></svg></div><div><h3>Veri Analizi</h3><p>Uydu ve iklim verilerini inceleyerek su kaynaklarının zaman içinde nasıl değiştiğini araştırıyorum.</p></div></div>
+<div class="topic"><div class="icon"><svg viewBox="0 0 24 24"><path d="m6 6 5 5m2 2 5 5M6 18l5-5m2-2 5-5M5 7v10m14-10v10"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><circle cx="12" cy="12" r="2"/></svg></div><div><h3>Makine Öğrenmesi</h3><p>Elma kalitesini sınıflandırmak ve tarımsal rekolteyi tahmin etmek için farklı modeller deniyorum.</p></div></div></section></div>
+
+<section id="muzisyenler" class="favs"><h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 17V5l12-3v13M9 9l12-3"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="18" cy="15" rx="3" ry="2.5"/></svg>En Sevdiğim Müzisyenler</h2>
+<div class="pair">
+<figure class="favorite"><div class="sleeve"><img src="deco.webp" alt="DECO*27 için renkli anime çizimi" loading="lazy"></div><figcaption>DECO*27</figcaption></figure>
+<figure class="favorite"><div class="sleeve"><img src="takanaka.webp" alt="Masayoshi Takanaka mavi gitarıyla" loading="lazy"></div><figcaption>Masayoshi Takanaka</figcaption></figure>
+</div></section>
+<section id="yonetmenler" class="favs"><h2><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M7 3v18M17 3v18M2 9h5m10 0h5M2 15h5m10 0h5M7 12h10"/></svg>En Sevdiğim Yönetmenler</h2>
+<div class="pair">
+<figure class="favorite"><div class="frame" aria-hidden="true"><svg viewBox="0 0 200 100">
+<defs><radialGradient id="forest"><stop stop-color="#74bf9c"/><stop offset="1" stop-color="#072e38"/></radialGradient></defs>
+<path fill="url(#forest)" d="M0 0h200v100H0z"/><circle cx="100" cy="42" r="29" fill="#fce7a8"/>
+<g fill="#081d25"><path id="trees" d="M0 0h23l10 32 17-12L36 38l13 36 12-40 4 18 14-13-14 21-2 38H0zM0 0h68L33 14z"/><use href="#trees" transform="translate(200) scale(-1 1)"/><path d="M0 65Q70 99 98 84Q150 69 200 76v24H0zM94 87l4-21q-6-8 2-10t3 10l5 21z"/></g>
+<path stroke="#efce7d" d="M42 55h2m37-26h1m42 41h2m20-27h1M74 73h2"/></svg></div><figcaption>Guillermo del Toro</figcaption></figure>
+<figure class="favorite"><div class="frame" aria-hidden="true"><svg viewBox="0 0 200 100">
+<defs><linearGradient id="space" x2="0" y2="1"><stop stop-color="#090e22"/><stop offset=".72" stop-color="#b35348"/><stop offset="1" stop-color="#ffbe72"/></linearGradient></defs>
+<path fill="url(#space)" d="M0 0h200v100H0z"/><path stroke="#fff" d="M20 12h.5m53 2h1m59 19h1m25-23h1m-118 23h1m9-14h.5m126 16h1"/><circle cx="100" cy="66" r="26" fill="#ffe1a3"/><path fill="#10121c" d="M0 87Q100 65 200 87v13H0z"/><path fill="#06070a" d="M89 78V20l20-3v61z"/><path fill="#30262b" d="M109 17l4 4v57h-4z"/></svg></div><figcaption>Stanley Kubrick</figcaption></figure>
+</div></section>
+<section id="oyunlar" class="favs"><h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5h8q4 0 5 5l1 7q0 4-4 2l-3-3H9l-3 3q-4 2-4-2l1-7q1-5 5-5ZM6 10.5h4M8 8.5v4"/><circle cx="15" cy="11.5" r=".6"/><circle cx="18" cy="9" r=".6"/></svg>Oynadığım Oyunlar</h2>
+<div class="pair">
+<figure class="favorite"><div class="game-cover"><img src="persona-3-reload.webp" width="1024" height="1024" loading="lazy" alt=""></div><figcaption>Persona 3 Reload</figcaption></figure>
+<figure class="favorite"><div class="game-cover"><img class="portrait" src="monster-hunter-world.jpg" width="600" height="800" loading="lazy" alt=""></div><figcaption>Monster Hunter: World</figcaption></figure>
+</div></section>
+<section id="oyun" class="favs" aria-label="Oyun">
+<div class="arcade-bar">
+<button data-game="night" aria-pressed="true">Gece Nöbeti</button>
+<button data-game="bloom" aria-pressed="false">Sakura Yakalama</button>
+<button id="expand" aria-label="Tam ekran" title="Tam ekran"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></svg><span>Tam ekran</span></button>
+</div>
+<div id="player">
+<iframe id="night" src="mini/gece.html" title="Gece Nöbeti" loading="lazy"></iframe>
+<iframe hidden id="bloom" data-src="mini/sakura.html" title="Sakura Yakalama"></iframe>
+</div>
+<p id="controls">WASD veya yön tuşlarıyla hareket et. Telefonda parmağını oyun alanında sürükle.</p>
+</section>
+<script type="module">
+const player=document.querySelector('#player'), expand=document.querySelector('#expand'), tabs=document.querySelectorAll('[data-game]')
+let current=player.querySelector('iframe')
+function pauseGame(){
+ const b=current.contentDocument?.querySelector('#pause')
+ if(b && !b.disabled) b.click()
+}
+for(const tab of tabs)tab.onclick=()=>{
+ const next=document.getElementById(tab.dataset.game)
+ if(next===current)return
+ pauseGame()
+ current.hidden=true
+ current=next
+ current.hidden=false
+ if(!current.hasAttribute('src'))current.src=current.dataset.src
+ for(const t of tabs)t.setAttribute('aria-pressed',t===tab)
+ document.querySelector('#controls').textContent=current.id==='night'?'WASD veya yön tuşlarıyla hareket et. Telefonda parmağını oyun alanında sürükle.':'Fare, parmak veya yön tuşlarıyla çiçekleri yakala. Mor ruhlardan kaç.'
+}
+new IntersectionObserver(([e])=>{if(!e.isIntersecting)pauseGame()}).observe(player)
+expand.onclick=async()=>{
+ try{await player.requestFullscreen();current.focus()}
+ catch{window.open(current.src,'_blank','noopener')}
+}
+</script>
+<section id="iletisim"><h2>İletişim</h2><div class="contacts"><a href="mailto:jadluho@gmail.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>jadluho@gmail.com</a><a href="tel:+905052460157"><svg viewBox="0 0 24 24"><path d="M5 2h3l2 6-3 2q2 5 7 7l2-3 6 2v3q0 3-3 3C10 21 3 14 2 5q0-3 3-3Z"/></svg>+90 505 246 01 57</a></div></section></main>
+<footer><div class="wrap">© 2026 Oğulcan Gem<div class="footlinks"><a href="https://github.com/OgulcanGem" target="_blank" rel="noopener">GitHub</a><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/o%C4%9Fulcan-gem-5625b9299/">LinkedIn</a></div></div></footer>
+<img class="dans" src="dans.png" alt="" aria-hidden="true" draggable="false" width="192" height="178">
+<script>
+const root=document.documentElement,c=document.querySelector('canvas'),ctx=c.getContext('2d'),motion=matchMedia('(prefers-reduced-motion: reduce)');
+const nav=[...document.querySelectorAll('nav a')];
+function mark(){nav.forEach(a=>a.classList.toggle('on',a.hash===(location.hash||'#hakkimda')))}
+mark();onhashchange=mark;
+document.querySelector('button').onclick=()=>{root.classList.toggle('light');draw(performance.now())};
+const {sin,cos,PI}=Math, points=[];
+for(let i=0;i<230;i++){
+ let u=i*2*PI/230,cu=cos(u),su=sin(u);
+ for(let j=0;j<62;j++){
+ let v=j*2*PI/62+u*2, r=.49+.09*sin(3*u),R=1+r*cos(v);
+ let x=R*cu,y=R*su,z=r*sin(v)+.39*sin(2*u+.5);
+ let a=y*.60-z*.8,b=y*.8+z*.6;
+ points.push([x*.88+a*.475,a*.88-x*.475,b,i,j])
+ }}
+let seed=121;function rand(){seed=seed*16807%2147483647;return seed/2147483647}
+let stars=Array.from({length:240},()=>[rand(),rand(),rand()]);
+function draw(t){
+ let w=c.width,h=c.height,k=Math.min(w/3.65,h/3.32),light=root.classList.contains('light'),turn=motion.matches?0:.22*sin(t*.00026),ct=cos(turn),st=sin(turn);
+ ctx.clearRect(0,0,w,h);
+ ctx.fillStyle=light?'#008280':'#61f8d3';
+ for(let [x,y,d] of stars){let size=k*.011*d;ctx.globalAlpha=d*.65;ctx.fillRect(x*w,y*h,size,size)}
+ let bins=Array.from({length:36},()=>[]);
+ for(let [x,y,z,i,j] of points){
+ let X=x*ct+z*st,Z=z*ct-x*st,scale=k*(1+Z*.075);
+ let depth=Math.max(0,Math.min(11,Math.floor((Z+1.45)*4)));
+ let color=X+.48*y+.4*sin(i*.055+j*.05);
+ bins[depth*3+(color<-.35?0:color<.42?1:2)].push([w*.5+X*scale,h*.5+y*scale]);
+ }
+ bins.forEach((list,n)=>{
+ let depth=Math.floor(n/3)/11;
+ ctx.fillStyle=(light?['#1654b3','#00889e','#00826c']:['#498fff','#39dce7','#58ffcb'])[n%3];
+ ctx.globalAlpha=.18+.82*depth;
+ ctx.beginPath();let size=k*(.0031+.006*depth);
+ for(let [x,y] of list){ctx.moveTo(x+size,y);ctx.arc(x,y,size,0,2*PI)}ctx.fill()
+ });ctx.globalAlpha=1
+}
+new ResizeObserver(()=>{let d=Math.min(2,devicePixelRatio);c.width=c.clientWidth*d;c.height=c.clientHeight*d;draw(performance.now())}).observe(c);
+let last=0;function animate(t){if(!motion.matches&&t-last>48&&c.getBoundingClientRect().bottom>0){draw(t);last=t}requestAnimationFrame(animate)}requestAnimationFrame(animate)
+</script></html>
